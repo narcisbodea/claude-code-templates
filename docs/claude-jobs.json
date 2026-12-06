@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-05T03:12:13.791232+00:00",
-  "totalJobs": 1260,
+  "lastUpdated": "2026-12-06T11:41:45.196405+00:00",
+  "totalJobs": 1264,
   "sources": [
     "Anthropic",
     "Ashby",
@@ -10,6 +10,321 @@
     "RemoteOK"
   ],
   "jobs": [
+    {
+      "id": "gr-aircallioinc-4401266009",
+      "company": "Aircall.io, Inc.",
+      "position": "Lead Software Engineer, Outbound Capabilities",
+      "location": "Madrid Office",
+      "locations": [
+        "Madrid Office"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Aircall is a unicorn AI-powered communications platform transforming how teams win with customers. For over a decade, we’ve believed voice builds the strongest business relationships. We bring voice, SMS, WhatsApp, and 250+ integrations together on one seamless workspace—so every customer...",
+      "applyUrl": "https://job-boards.greenhouse.io/aircallioinc/jobs/4401266009",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/aircallioinc/jobs/4401266009",
+      "postedAt": "2026-12-05T10:20:43-05:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "TypeScript",
+        "Node.js",
+        "PostgreSQL",
+        "AWS",
+        "Cursor",
+        "Copilot",
+        "GraphQL"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-security-lead-remote-europe-everai-1138606",
+      "company": "EverAI",
+      "position": "Security Lead (Remote - Europe)",
+      "location": "Remote (Europe)",
+      "locations": [
+        "Europe"
+      ],
+      "remote": true,
+      "salary": "$90k–$150k",
+      "description": "Our Vision & Products ð EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+      "postedAt": "2026-12-05T08:00:04+00:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "GCP",
+        "Kubernetes",
+        "Rails"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-whiskeylibrary-9a7ecf96-273e-461a-afb0-69b0b1716c52",
+      "company": "Whiskeylibrary",
+      "position": "Creative Strategist, Direct Response Ads",
+      "location": "United States",
+      "locations": [
+        "United States"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Type: Full-time, 40 hours a week, contract, month to month\n\nLocation: Remote, any country. You must work US Eastern hours.\n\nPay: $5,000 to $10,000 a month (USD), based on experience, plus 3% of spend on your winning ads\n\n \n\n\nWRITE THE ADS THAT FIND THE NEXT 10,000 BOURBON DRINKERS\n\n \n\nMost people...",
+      "applyUrl": "https://jobs.ashbyhq.com/whiskeylibrary/9a7ecf96-273e-461a-afb0-69b0b1716c52",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/whiskeylibrary/9a7ecf96-273e-461a-afb0-69b0b1716c52",
+      "postedAt": "2026-12-05T04:56:53.620+00:00",
+      "tags": [
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "as-sweetspot-b729d117-96f5-47dd-9eb9-f6c2b2b08305",
+      "company": "Sweetspot",
+      "position": "Creative Strategist (AI-Native, Direct Response)",
+      "location": "New York City",
+      "locations": [
+        "New York City"
+      ],
+      "remote": false,
+      "salary": "$4K – $8K per month • Offers Bonus",
+      "description": "ABOUT SWEETSPOT HEATING & COOLING\n\nSweetSpot is a growing home-services company in the New York metro, and we are building our creative team from zero. This is the number one creative seat in the company, not a slot in a large agency hierarchy. The strategist hired here owns the function, works...",
+      "applyUrl": "https://jobs.ashbyhq.com/sweetspot/b729d117-96f5-47dd-9eb9-f6c2b2b08305",
+      "source": "Ashby",
+      "sourceUrl": "https://jobs.ashbyhq.com/sweetspot/b729d117-96f5-47dd-9eb9-f6c2b2b08305",
+      "postedAt": "2026-12-05T04:55:42.933+00:00",
+      "tags": [
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-andurilindustries-5030386007",
+      "company": "Anduril Industries",
+      "position": "DevOps Engineer",
+      "location": "Fort Collins, Colorado, United States",
+      "locations": [
+        "Fort Collins, Colorado, United States"
+      ],
+      "remote": false,
+      "salary": "$127,000- $170,000",
+      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
+      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5030386007?gh_jid=5030386007",
+      "source": "Greenhouse",
+      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5030386007?gh_jid=5030386007",
+      "postedAt": "2026-12-05T01:49:51-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Docker"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-andurilindustries-5256306007",
+      "company": "Anduril Industries",
+      "position": "DevOps Engineer, Radar",
+      "location": "Fort Collins, Colorado, United States",
+      "locations": [
+        "Fort Collins, Colorado, United States"
+      ],
+      "remote": false,
+      "salary": "$127,000- $170,000",
+      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
+      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256306007?gh_jid=5256306007",
+      "source": "Greenhouse",
+      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256306007?gh_jid=5256306007",
+      "postedAt": "2026-12-05T01:49:51-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Docker"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-andurilindustries-5256305007",
+      "company": "Anduril Industries",
+      "position": "Platform Engineer, Radar",
+      "location": "Fort Collins, Colorado, United States",
+      "locations": [
+        "Fort Collins, Colorado, United States"
+      ],
+      "remote": false,
+      "salary": "$127,000- $170,000",
+      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
+      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256305007?gh_jid=5256305007",
+      "source": "Greenhouse",
+      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256305007?gh_jid=5256305007",
+      "postedAt": "2026-12-05T01:49:51-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Docker"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-andurilindustries-5256304007",
+      "company": "Anduril Industries",
+      "position": "Software Quality Engineer, Radar",
+      "location": "Fort Collins, Colorado, United States",
+      "locations": [
+        "Fort Collins, Colorado, United States"
+      ],
+      "remote": false,
+      "salary": "$127,000- $170,000",
+      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
+      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256304007?gh_jid=5256304007",
+      "source": "Greenhouse",
+      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256304007?gh_jid=5256304007",
+      "postedAt": "2026-12-05T01:49:51-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Docker"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "gr-elastic-8223688",
+      "company": "Elastic",
+      "position": "Principal AI Engineer - Context - Agents and Context",
+      "location": "Canada",
+      "locations": [
+        "Canada"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the...",
+      "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8223688&gh_jid=8223688",
+      "source": "Greenhouse",
+      "sourceUrl": "https://jobs.elastic.co/jobs?gh_jid=8223688&gh_jid=8223688",
+      "postedAt": "2026-12-05T00:07:35-05:00",
+      "tags": [
+        "Claude Code",
+        "TypeScript",
+        "Python",
+        "MCP"
+      ],
+      "companyIcon": "https://elastic.co/favicon.ico"
+    },
+    {
+      "id": "anth-5502425008",
+      "company": "Anthropic",
+      "position": "Product Marketing Manager, Integrations and Partners for Claude Apps",
+      "location": "San Francisco, CA · New York City, NY",
+      "locations": [
+        "San Francisco, CA",
+        "New York City, NY"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "We're looking for a senior Product Marketing Manager to lead product marketing for Claude integrations and partners. Connectors, plugins and app integrations help people use Claude with the tools they already know and love. You'll lead integration launches and work with partners to show people what...",
+      "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
+      "source": "Anthropic",
+      "sourceUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
+      "postedAt": "2026-12-05T00:05:34-05:00",
+      "tags": [
+        "Claude Code",
+        "MCP",
+        "Anthropic"
+      ],
+      "companyIcon": "https://www.anthropic.com/favicon.ico"
+    },
+    {
+      "id": "gr-warp-5828901004",
+      "company": "Warp",
+      "position": "Analytics Engineer",
+      "location": "Remote within US & Canada",
+      "locations": [
+        "Remote within US & Canada"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Warp: We're Building the Platform for Agentic Development Warp began with the vision of reimagining one of the fundamental dev tools, the terminal, to make it more usable and powerful for all developers. As AI has advanced, Warp has evolved beyond its terminal roots into a full agentic development...",
+      "applyUrl": "https://job-boards.greenhouse.io/warp/jobs/5828901004",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/warp/jobs/5828901004",
+      "postedAt": "2026-12-05T00:00:15-05:00",
+      "tags": [
+        "Claude Code",
+        "Python",
+        "Rust",
+        "GCP",
+        "Docker"
+      ],
+      "companyIcon": "https://warp.dev/favicon.ico"
+    },
+    {
+      "id": "gr-warp-6263363004",
+      "company": "Warp",
+      "position": "Mid-Market Account Executive",
+      "location": "New York, New York",
+      "locations": [
+        "New York, New York"
+      ],
+      "remote": false,
+      "salary": "",
+      "description": "Warp: We're Building the Platform for Agentic Development Warp began with the vision of reimagining one of the fundamental dev tools, the terminal, to make it more usable and powerful for all developers. As AI has advanced, Warp has evolved beyond its terminal roots into a full agentic development...",
+      "applyUrl": "https://job-boards.greenhouse.io/warp/jobs/6263363004",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/warp/jobs/6263363004",
+      "postedAt": "2026-12-05T00:00:15-05:00",
+      "tags": [
+        "Claude Code",
+        "Docker"
+      ],
+      "companyIcon": "https://warp.dev/favicon.ico"
+    },
+    {
+      "id": "gr-warp-6163780004",
+      "company": "Warp",
+      "position": "Software Engineer, Enterprise Security",
+      "location": "Remote within US & Canada",
+      "locations": [
+        "Remote within US & Canada"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Warp: We're Building the Platform for Agentic Development Warp began with the vision of reimagining one of the fundamental dev tools, the terminal, to make it more usable and powerful for all developers. As AI has advanced, Warp has evolved beyond its terminal roots into a full agentic development...",
+      "applyUrl": "https://job-boards.greenhouse.io/warp/jobs/6163780004",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/warp/jobs/6163780004",
+      "postedAt": "2026-12-05T00:00:15-05:00",
+      "tags": [
+        "Claude Code",
+        "Docker"
+      ],
+      "companyIcon": "https://warp.dev/favicon.ico"
+    },
+    {
+      "id": "gr-warp-4324888004",
+      "company": "Warp",
+      "position": "Software Engineer",
+      "location": "Remote within US and Canada",
+      "locations": [
+        "Remote within US and Canada"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "Warp: We're Building the Platform for Agentic Development Warp began with the vision of reimagining one of the fundamental dev tools, the terminal, to make it more usable and powerful for all developers. As AI has advanced, Warp has evolved beyond its terminal roots into a full agentic development...",
+      "applyUrl": "https://job-boards.greenhouse.io/warp/jobs/4324888004",
+      "source": "Greenhouse",
+      "sourceUrl": "https://job-boards.greenhouse.io/warp/jobs/4324888004",
+      "postedAt": "2026-12-05T00:00:14-05:00",
+      "tags": [
+        "Claude Code",
+        "Rust",
+        "Go",
+        "Docker"
+      ],
+      "companyIcon": "https://warp.dev/favicon.ico"
+    },
     {
       "id": "as-inngest-3c701202-a772-434b-99d5-1cdcb3bd1132",
       "company": "Inngest",
@@ -1587,6 +1902,26 @@
       "companyIcon": ""
     },
     {
+      "id": "rok-remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+      "company": "EverAI",
+      "position": "Junior Performance Marketer (Remote - Ukraine)",
+      "location": "Remote (Europe)",
+      "locations": [
+        "Europe"
+      ],
+      "remote": true,
+      "salary": "$37k–$47k",
+      "description": "Our Vision & Products ð EverAI — Building the Future of AI Companionship One of the Top Largest & Fastest-Growing AI Companies in the World 60 Million Users in 3 years — Help Us Reach 100M first, 500M next At EverAI , we’re shaping what it means to connect with AI. With 60 million users and...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-junior-performance-marketer-remote-ukraine-everai-1138561",
+      "postedAt": "2026-12-04T09:20:05+00:00",
+      "tags": [
+        "Claude Code"
+      ],
+      "companyIcon": ""
+    },
+    {
       "id": "as-ruby-labs-9cf6eaa4-ed1c-4b4f-b5ee-24311c234f01",
       "company": "Ruby Labs",
       "position": "US Tax and Accounting Specialist (CPA / EA), Part-time",
@@ -1836,6 +2171,32 @@
         "Docker",
         "Copilot",
         "MCP"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "rok-remote-staff-engineer-mobile-healthie-1138549",
+      "company": "Healthie",
+      "position": "Staff Engineer, Mobile",
+      "location": "Remote (Worldwide)",
+      "locations": [
+        "Worldwide"
+      ],
+      "remote": true,
+      "salary": "$190,000 - $220,000",
+      "description": "Our Mission Healthie is an AI-Native, ONC Certified EHR for modern outpatient healthcare. Healthie is proud to power clinically excellent healthcare for over 40,000 providers who deliver clinically excellent healthcare - longitudinal and collaboratively, with patient and provider experiences at the...",
+      "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+      "source": "RemoteOK",
+      "sourceUrl": "https://remoteok.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+      "postedAt": "2026-12-04T05:40:10+00:00",
+      "tags": [
+        "Claude Code",
+        "React Native",
+        "Cursor",
+        "Swift",
+        "Kotlin",
+        "Ruby",
+        "Rails"
       ],
       "companyIcon": ""
     },
@@ -2368,19 +2729,20 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-mongodb-7590735",
+      "id": "gr-mongodb-7392902",
       "company": "MongoDB",
       "position": "Senior Software Engineer, Forward Deployed AI Engineer",
-      "location": "Ireland",
+      "location": "Cork, Ireland · Dublin, Ireland",
       "locations": [
-        "Ireland"
+        "Cork, Ireland",
+        "Dublin, Ireland"
       ],
       "remote": false,
       "salary": "",
       "description": "MongoDB is looking for an outstanding person to join our newly created Forward Deployed Engineering team and take on a key role in our extended R&D organization. Forward Deployed Engineering is linking the work of teams engaged on application modernization roles with our Product and Engineering...",
-      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7590735",
+      "applyUrl": "https://www.mongodb.com/careers/job/?gh_jid=7392902",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=7590735",
+      "sourceUrl": "https://www.mongodb.com/careers/job/?gh_jid=7392902",
       "postedAt": "2026-12-03T16:49:09-05:00",
       "tags": [
         "Claude Code",
@@ -2611,50 +2973,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-andurilindustries-5030386007",
-      "company": "Anduril Industries",
-      "position": "DevOps Engineer",
-      "location": "Fort Collins, Colorado, United States",
-      "locations": [
-        "Fort Collins, Colorado, United States"
-      ],
-      "remote": false,
-      "salary": "$127,000- $170,000",
-      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5030386007?gh_jid=5030386007",
-      "source": "Greenhouse",
-      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5030386007?gh_jid=5030386007",
-      "postedAt": "2026-12-03T13:44:45-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Docker"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-andurilindustries-5256306007",
-      "company": "Anduril Industries",
-      "position": "DevOps Engineer, Radar",
-      "location": "Fort Collins, Colorado, United States",
-      "locations": [
-        "Fort Collins, Colorado, United States"
-      ],
-      "remote": false,
-      "salary": "$127,000- $170,000",
-      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256306007?gh_jid=5256306007",
-      "source": "Greenhouse",
-      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256306007?gh_jid=5256306007",
-      "postedAt": "2026-12-03T13:44:45-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Docker"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-andurilindustries-5089044007",
       "company": "Anduril Industries",
       "position": "Full Stack Software Engineer",
@@ -2680,28 +2998,6 @@
         "AWS",
         "GCP",
         "Azure"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-andurilindustries-5256305007",
-      "company": "Anduril Industries",
-      "position": "Platform Engineer, Radar",
-      "location": "Fort Collins, Colorado, United States",
-      "locations": [
-        "Fort Collins, Colorado, United States"
-      ],
-      "remote": false,
-      "salary": "$127,000- $170,000",
-      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256305007?gh_jid=5256305007",
-      "source": "Greenhouse",
-      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256305007?gh_jid=5256305007",
-      "postedAt": "2026-12-03T13:44:45-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Docker"
       ],
       "companyIcon": ""
     },
@@ -2783,28 +3079,6 @@
         "Cursor",
         "Copilot",
         "Java"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "gr-andurilindustries-5256304007",
-      "company": "Anduril Industries",
-      "position": "Software Quality Engineer, Radar",
-      "location": "Fort Collins, Colorado, United States",
-      "locations": [
-        "Fort Collins, Colorado, United States"
-      ],
-      "remote": false,
-      "salary": "$127,000- $170,000",
-      "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how...",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256304007?gh_jid=5256304007",
-      "source": "Greenhouse",
-      "sourceUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5256304007?gh_jid=5256304007",
-      "postedAt": "2026-12-03T13:44:45-05:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Docker"
       ],
       "companyIcon": ""
     },
@@ -5050,19 +5324,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8359997",
+      "id": "gr-samsara-8359994",
       "company": "Samsara",
       "position": "Lead Design Engineer",
-      "location": "Remote - Canada",
+      "location": "Remote - US",
       "locations": [
-        "Remote - Canada"
+        "Remote - US"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
       "postedAt": "2026-12-02T10:47:46-05:00",
       "tags": [
         "Claude Code",
@@ -5200,33 +5474,6 @@
         "MCP"
       ],
       "companyIcon": ""
-    },
-    {
-      "id": "gr-elastic-8223681",
-      "company": "Elastic",
-      "position": "Principal AI Engineer - Context - Agents and Context",
-      "location": "Greece · Ireland · Poland · Spain · United Kingdom",
-      "locations": [
-        "Greece",
-        "Ireland",
-        "Poland",
-        "Spain",
-        "United Kingdom"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the...",
-      "applyUrl": "https://jobs.elastic.co/jobs?gh_jid=8223681&gh_jid=8223681",
-      "source": "Greenhouse",
-      "sourceUrl": "https://jobs.elastic.co/jobs?gh_jid=8223681&gh_jid=8223681",
-      "postedAt": "2026-12-02T10:38:36-05:00",
-      "tags": [
-        "Claude Code",
-        "TypeScript",
-        "Python",
-        "MCP"
-      ],
-      "companyIcon": "https://elastic.co/favicon.ico"
     },
     {
       "id": "gr-quintoandar-4472905009",
@@ -8279,19 +8526,19 @@
       "companyIcon": "https://gusto.com/favicon.ico"
     },
     {
-      "id": "gr-brex-8966312002",
+      "id": "gr-brex-8966308002",
       "company": "Brex",
       "position": "Staff Design Engineer, Design Infrastructure",
-      "location": "Seattle, Washington, United States",
+      "location": "New York, New York, United States",
       "locations": [
-        "Seattle, Washington, United States"
+        "New York, New York, United States"
       ],
       "remote": false,
       "salary": "$240,000 - $300,000",
       "description": "Why join us Brex is the intelligent finance platform that enables companies to spend smarter and move faster in more than 200 markets. By combining global corporate cards and banking with intuitive spend management, bill pay, and travel software, Brex enables founders and finance teams to...",
-      "applyUrl": "https://www.brex.com/careers/8966312002?gh_jid=8966312002",
+      "applyUrl": "https://www.brex.com/careers/8966308002?gh_jid=8966308002",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.brex.com/careers/8966312002?gh_jid=8966312002",
+      "sourceUrl": "https://www.brex.com/careers/8966308002?gh_jid=8966308002",
       "postedAt": "2026-12-01T11:18:08-05:00",
       "tags": [
         "Claude Code",
@@ -8509,34 +8756,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-aircallioinc-4401266009",
-      "company": "Aircall.io, Inc.",
-      "position": "Lead Software Engineer, Outbound Capabilities",
-      "location": "Madrid Office",
-      "locations": [
-        "Madrid Office"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Aircall is a unicorn AI-powered communications platform transforming how teams win with customers. For over a decade, we’ve believed voice builds the strongest business relationships. We bring voice, SMS, WhatsApp, and 250+ integrations together on one seamless workspace—so every customer...",
-      "applyUrl": "https://job-boards.greenhouse.io/aircallioinc/jobs/4401266009",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/aircallioinc/jobs/4401266009",
-      "postedAt": "2026-12-01T07:43:44-05:00",
-      "tags": [
-        "Claude Code",
-        "React",
-        "TypeScript",
-        "Node.js",
-        "PostgreSQL",
-        "AWS",
-        "Cursor",
-        "Copilot",
-        "GraphQL"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-gusto-7905578",
       "company": "Gusto",
       "position": "IT Internal Controls",
@@ -8559,19 +8778,19 @@
       "companyIcon": "https://gusto.com/favicon.ico"
     },
     {
-      "id": "gr-fivetran-7818374003",
+      "id": "gr-fivetran-7865591003",
       "company": "Fivetran",
       "position": "Senior Software Engineer, Metadata",
-      "location": "Ontario, Canada",
+      "location": "Oakland, California, United States",
       "locations": [
-        "Ontario, Canada"
+        "Oakland, California, United States"
       ],
       "remote": false,
       "salary": "",
       "description": "From Fivetran’s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We’re proud that more...",
-      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7818374003",
+      "applyUrl": "https://www.fivetran.com/careers/job?gh_jid=7865591003",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7818374003",
+      "sourceUrl": "https://www.fivetran.com/careers/job?gh_jid=7865591003",
       "postedAt": "2026-12-01T03:01:24-05:00",
       "tags": [
         "Claude Code",
@@ -10991,19 +11210,19 @@
       "companyIcon": "https://mattermost.com/favicon.ico"
     },
     {
-      "id": "gr-mattermost-5405811008",
+      "id": "gr-mattermost-5405812008",
       "company": "Mattermost",
       "position": "Staff Full Stack Engineer",
-      "location": "United States",
+      "location": "Toronto, Ontario, Canada",
       "locations": [
-        "United States"
+        "Toronto, Ontario, Canada"
       ],
       "remote": false,
-      "salary": "$172,724 – $227,135",
+      "salary": "$195,001 – $238,965",
       "description": "Mattermost is the leading collaborative workflow platform for defense, intelligence, security, and critical infrastructure. Trusted by the U.S. Department of War and Fortune 500s, our platform runs on-premises and in private clouds, delivering secure messaging, file sharing, workflow automation,...",
-      "applyUrl": "https://job-boards.greenhouse.io/mattermost/jobs/5405811008",
+      "applyUrl": "https://job-boards.greenhouse.io/mattermost/jobs/5405812008",
       "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/mattermost/jobs/5405811008",
+      "sourceUrl": "https://job-boards.greenhouse.io/mattermost/jobs/5405812008",
       "postedAt": "2026-11-25T13:32:18-05:00",
       "tags": [
         "Claude Code",
@@ -13101,26 +13320,6 @@
         "Claude Code",
         "AWS",
         "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-whiskeylibrary-531608f3-2814-4ce4-98c8-8a1b4635e1f1",
-      "company": "Whiskeylibrary",
-      "position": "Creative Strategist, Direct Response Ads",
-      "location": "United States",
-      "locations": [
-        "United States"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Type: Full-time, 40 hours a week, contract, month to month\n\nLocation: Remote, any country. You must work US Eastern hours.\n\nPay: $5,000 to $10,000 a month (USD), based on experience, plus 3% of spend on your winning ads\n\n \n\n\nWRITE THE ADS THAT FIND THE NEXT 10,000 BOURBON DRINKERS\n\n \n\nMost people...",
-      "applyUrl": "https://jobs.ashbyhq.com/whiskeylibrary/531608f3-2814-4ce4-98c8-8a1b4635e1f1",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/whiskeylibrary/531608f3-2814-4ce4-98c8-8a1b4635e1f1",
-      "postedAt": "2026-11-22T05:57:20.291+00:00",
-      "tags": [
-        "Claude Code"
       ],
       "companyIcon": ""
     },
@@ -16201,27 +16400,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-warp-6263363004",
-      "company": "Warp",
-      "position": "Mid-Market Account Executive",
-      "location": "New York, New York",
-      "locations": [
-        "New York, New York"
-      ],
-      "remote": false,
-      "salary": "",
-      "description": "Warp: We're Building the Platform for Agentic Development Warp began with the vision of reimagining one of the fundamental dev tools, the terminal, to make it more usable and powerful for all developers. As AI has advanced, Warp has evolved beyond its terminal roots into a full agentic development...",
-      "applyUrl": "https://job-boards.greenhouse.io/warp/jobs/6263363004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/warp/jobs/6263363004",
-      "postedAt": "2026-11-16T16:02:10-05:00",
-      "tags": [
-        "Claude Code",
-        "Docker"
-      ],
-      "companyIcon": "https://warp.dev/favicon.ico"
-    },
-    {
       "id": "as-sentilink-06efc456-e3e6-493c-a3b0-16d4feefc34d",
       "company": "Sentilink",
       "position": "Tech Lead, Product Security Software Engineer",
@@ -16623,26 +16801,6 @@
         "Docker",
         "Kubernetes",
         "Cursor"
-      ],
-      "companyIcon": ""
-    },
-    {
-      "id": "as-sweetspot-b884afcc-b26d-40fd-b11a-b6651cb3ae8f",
-      "company": "Sweetspot",
-      "position": "Creative Strategist (AI-Native, Direct Response)",
-      "location": "New York City",
-      "locations": [
-        "New York City"
-      ],
-      "remote": true,
-      "salary": "$4K – $8K per month • Offers Bonus",
-      "description": "ABOUT SWEETSPOT HEATING & COOLING\n\nSweetSpot is a growing home-services company in the New York metro, and we are building our creative team from zero. This is the number one creative seat in the company, not a slot in a large agency hierarchy. The strategist hired here owns the function, works...",
-      "applyUrl": "https://jobs.ashbyhq.com/sweetspot/b884afcc-b26d-40fd-b11a-b6651cb3ae8f",
-      "source": "Ashby",
-      "sourceUrl": "https://jobs.ashbyhq.com/sweetspot/b884afcc-b26d-40fd-b11a-b6651cb3ae8f",
-      "postedAt": "2026-11-15T00:15:49.039+00:00",
-      "tags": [
-        "Claude Code"
       ],
       "companyIcon": ""
     },
@@ -19595,29 +19753,6 @@
         "MySQL"
       ],
       "companyIcon": ""
-    },
-    {
-      "id": "gr-warp-4324888004",
-      "company": "Warp",
-      "position": "Software Engineer",
-      "location": "Remote within US and Canada",
-      "locations": [
-        "Remote within US and Canada"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Warp: We're Building the Platform for Agentic Development Warp began with the vision of reimagining one of the fundamental dev tools, the terminal, to make it more usable and powerful for all developers. As AI has advanced, Warp has evolved beyond its terminal roots into a full agentic development...",
-      "applyUrl": "https://job-boards.greenhouse.io/warp/jobs/4324888004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/warp/jobs/4324888004",
-      "postedAt": "2026-11-06T17:04:03-05:00",
-      "tags": [
-        "Claude Code",
-        "Rust",
-        "Go",
-        "Docker"
-      ],
-      "companyIcon": "https://warp.dev/favicon.ico"
     },
     {
       "id": "as-wealthbox-82e0339d-8ff8-4fd2-9a1b-26ead23aff5d",
@@ -25339,51 +25474,6 @@
         "MySQL"
       ],
       "companyIcon": ""
-    },
-    {
-      "id": "gr-warp-6163780004",
-      "company": "Warp",
-      "position": "Software Engineer, Enterprise Security",
-      "location": "Remote within US & Canada",
-      "locations": [
-        "Remote within US & Canada"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Warp: We're Building the Platform for Agentic Development Warp began with the vision of reimagining one of the fundamental dev tools, the terminal, to make it more usable and powerful for all developers. As AI has advanced, Warp has evolved beyond its terminal roots into a full agentic development...",
-      "applyUrl": "https://job-boards.greenhouse.io/warp/jobs/6163780004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/warp/jobs/6163780004",
-      "postedAt": "2026-10-15T12:25:29-04:00",
-      "tags": [
-        "Claude Code",
-        "Docker"
-      ],
-      "companyIcon": "https://warp.dev/favicon.ico"
-    },
-    {
-      "id": "gr-warp-5828901004",
-      "company": "Warp",
-      "position": "Analytics Engineer",
-      "location": "Remote within US & Canada",
-      "locations": [
-        "Remote within US & Canada"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Warp: We're Building the Platform for Agentic Development Warp began with the vision of reimagining one of the fundamental dev tools, the terminal, to make it more usable and powerful for all developers. As AI has advanced, Warp has evolved beyond its terminal roots into a full agentic development...",
-      "applyUrl": "https://job-boards.greenhouse.io/warp/jobs/5828901004",
-      "source": "Greenhouse",
-      "sourceUrl": "https://job-boards.greenhouse.io/warp/jobs/5828901004",
-      "postedAt": "2026-10-15T12:24:40-04:00",
-      "tags": [
-        "Claude Code",
-        "Python",
-        "Rust",
-        "GCP",
-        "Docker"
-      ],
-      "companyIcon": "https://warp.dev/favicon.ico"
     },
     {
       "id": "le-atomcomputing-3378aa55-86c5-449f-b3e9-0ebb73d8ee0b",
