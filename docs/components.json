@@ -27216,7 +27216,7 @@
       },
       "serverCard": {
         "url": "https://mcp.aitmpl.com/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -27941,7 +27941,7 @@
       },
       "serverCard": {
         "url": "https://mcp.gitranks.com/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -28057,12 +28057,12 @@
       },
       "serverCard": {
         "url": "https://huggingface.co/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
         "name": "co.huggingface/mcp",
-        "version": "0.5.4",
+        "version": "0.5.5",
         "title": "Hugging Face",
         "websiteUrl": "https://huggingface.co/mcp",
         "repository": null,
@@ -29852,7 +29852,7 @@
       },
       "serverCard": {
         "url": "https://mcp.feraterra.app/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": false,
         "errors": [
           "/ '$schema' is a required property",
@@ -29860,7 +29860,7 @@
         ],
         "endpointMatches": true,
         "name": "io.github.FeraTerra/mcp-server-feraterra",
-        "version": "1.0.8",
+        "version": "1.2.1",
         "title": "Fera Terra — Polymarket & Hyperliquid Orderbook Backtester",
         "websiteUrl": "https://feraterra.app",
         "repository": null,
@@ -30210,7 +30210,7 @@
       },
       "serverCard": {
         "url": "https://mcp.openany.si/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30405,7 +30405,7 @@
       },
       "serverCard": {
         "url": "https://mcp.bulkpublish.com/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -30878,7 +30878,7 @@
       },
       "serverCard": {
         "url": "https://mcp.pageree.com/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31037,7 +31037,7 @@
       },
       "serverCard": {
         "url": "https://saascity.io/api/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31089,7 +31089,7 @@
       },
       "serverCard": {
         "url": "https://seoaeogeo.app/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31293,7 +31293,7 @@
       },
       "serverCard": {
         "url": "https://callforme.tel/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": false,
         "errors": [
           "/ '$schema' is a required property",
@@ -31603,6 +31603,19 @@
         "hash": "b0949fa5cd51d1c1",
         "version": "2.12.0",
         "scannedAt": "2026-12-03T18:24:58Z"
+      },
+      "serverCard": {
+        "url": "https://www.taskade.com/mcp/server-card",
+        "checkedAt": "2026-12-08T14:12:47Z",
+        "valid": true,
+        "errors": [],
+        "endpointMatches": true,
+        "name": "io.github.taskade/mcp-server",
+        "version": "1.0.0",
+        "title": "Taskade MCP",
+        "websiteUrl": "https://www.taskade.com/mcp",
+        "repository": "https://github.com/taskade/mcp",
+        "protocolVersions": []
       }
     },
     {
@@ -31705,7 +31718,7 @@
       },
       "serverCard": {
         "url": "https://zambo.dev/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": false,
         "errors": [
           "/$schema 'https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json' does not match '^https://static\\\\.modelcontextprotocol\\\\.io/schemas/v1/server-card\\\\.schema\\\\.json$'",
@@ -31909,7 +31922,7 @@
       },
       "serverCard": {
         "url": "https://cheapcarent.com/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
@@ -31955,7 +31968,7 @@
       },
       "serverCard": {
         "url": "https://govisit.ai/mcp/server-card",
-        "checkedAt": "2026-12-07T13:03:05Z",
+        "checkedAt": "2026-12-08T14:12:47Z",
         "valid": true,
         "errors": [],
         "endpointMatches": true,
